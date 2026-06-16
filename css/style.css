@@ -261,6 +261,15 @@ section h2::after {
   margin: 0 auto 2rem;
   border-radius: 16px;
   filter: drop-shadow(0 4px 20px rgba(0, 0, 0, 0.35));
+  transition: filter 0.4s ease;
+}
+
+.hero-logo:hover {
+  filter:
+    drop-shadow(0 0 4px rgba(255, 255, 255, 0.95))
+    drop-shadow(0 0 12px rgba(255, 255, 255, 0.75))
+    drop-shadow(0 0 28px rgba(255, 255, 255, 0.45))
+    drop-shadow(0 0 55px rgba(255, 255, 255, 0.20));
 }
 
 #accueil h1 {
