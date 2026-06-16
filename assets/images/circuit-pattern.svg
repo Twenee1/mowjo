@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="500" viewBox="0 0 700 500">
+
+  <!-- Traces principales -->
+  <g stroke="#1A4F6E" fill="none" stroke-linecap="round" stroke-linejoin="round" opacity="0.12">
+
+    <!-- Highway supérieure : entre et sort à y=120 sur les deux bords -->
+    <path d="M 0,120 L 160,120 L 220,170 L 440,170 L 500,120 L 700,120" stroke-width="2.5"/>
+
+    <!-- Highway inférieure : entre et sort à y=380 sur les deux bords -->
+    <path d="M 0,380 L 110,380 L 170,320 L 460,320 L 520,380 L 700,380" stroke-width="3"/>
+
+    <!-- Boucle supérieure : (220,170) → détour par le haut → (500,120) -->
+    <path d="M 220,170 L 220,80 L 370,80 L 500,120" stroke-width="1.8"/>
+
+    <!-- Lien vertical gauche : (220,170) → (170,320) via connexion puce -->
+    <path d="M 220,170 L 220,260 L 170,320" stroke-width="1.8"/>
+
+    <!-- Lien vertical droit : (440,170) → (460,320) -->
+    <path d="M 440,170 L 440,240 L 460,320" stroke-width="1.8"/>
+
+    <!-- Trace reliant broche gauche de la puce au lien vertical gauche -->
+    <line x1="220" y1="221" x2="285" y2="221" stroke-width="1.5" stroke-linecap="square"/>
+
+    <!-- Trace reliant broche droite de la puce au lien vertical droit -->
+    <line x1="405" y1="203" x2="440" y2="203" stroke-width="1.5" stroke-linecap="square"/>
+
+    <!-- Branche descendante depuis highway basse (sort en bas à x=400) -->
+    <path d="M 310,320 L 310,420 L 400,420 L 400,500" stroke-width="1.8"/>
+
+    <!-- Court segment haut droite -->
+    <path d="M 600,120 L 600,55 L 700,55" stroke-width="1.5"/>
+
+    <!-- Trace intérieure vers highway basse (ne touche pas les bords) -->
+    <path d="M 60,250 L 115,295 L 170,320" stroke-width="1.5"/>
+
+  </g>
+
+  <!-- Points de jonction -->
+  <g fill="#1A4F6E" opacity="0.20">
+    <circle cx="220" cy="170" r="5.5"/>
+    <circle cx="440" cy="170" r="5"/>
+    <circle cx="370" cy="80"  r="4"/>
+    <circle cx="170" cy="320" r="5"/>
+    <circle cx="460" cy="320" r="5"/>
+    <circle cx="310" cy="320" r="4"/>
+    <circle cx="310" cy="420" r="4"/>
+    <circle cx="400" cy="420" r="4"/>
+    <circle cx="600" cy="120" r="4"/>
+    <circle cx="600" cy="55"  r="3"/>
+    <circle cx="220" cy="221" r="3"/>
+    <circle cx="440" cy="203" r="3"/>
+  </g>
+
+  <!-- Puce CI (circuit intégré) -->
+  <g stroke="#1A4F6E" fill="none" opacity="0.13">
+    <!-- Boîtier -->
+    <rect x="285" y="188" width="120" height="82" rx="4" stroke-width="1.5"/>
+    <!-- Encoche de repérage (orientation) -->
+    <path d="M 337,188 Q 345,181 353,188" stroke-width="1" stroke-linecap="round"/>
+    <!-- Broches gauche -->
+    <line x1="262" y1="203" x2="285" y2="203" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="262" y1="221" x2="285" y2="221" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="262" y1="239" x2="285" y2="239" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="262" y1="257" x2="285" y2="257" stroke-width="1.5" stroke-linecap="square"/>
+    <!-- Broches droite -->
+    <line x1="405" y1="203" x2="432" y2="203" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="405" y1="221" x2="432" y2="221" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="405" y1="239" x2="432" y2="239" stroke-width="1.5" stroke-linecap="square"/>
+    <line x1="405" y1="257" x2="432" y2="257" stroke-width="1.5" stroke-linecap="square"/>
+    <!-- Terminaux (pastilles) aux extrémités des broches -->
+    <circle cx="262" cy="203" r="2.5" fill="#1A4F6E"/>
+    <circle cx="262" cy="221" r="2.5" fill="#1A4F6E"/>
+    <circle cx="262" cy="239" r="2.5" fill="#1A4F6E"/>
+    <circle cx="262" cy="257" r="2.5" fill="#1A4F6E"/>
+    <circle cx="432" cy="203" r="2.5" fill="#1A4F6E"/>
+    <circle cx="432" cy="221" r="2.5" fill="#1A4F6E"/>
+    <circle cx="432" cy="239" r="2.5" fill="#1A4F6E"/>
+    <circle cx="432" cy="257" r="2.5" fill="#1A4F6E"/>
+  </g>
+
+</svg>
